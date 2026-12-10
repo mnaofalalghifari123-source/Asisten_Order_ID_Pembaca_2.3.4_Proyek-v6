@@ -1,0 +1,2 @@
+-keep class com.assistant.lalamoveauto.pembaca.IShizukuReaderService** { *; }
+-keep class com.assistant.lalamoveauto.pembaca.ShizukuReaderService { *; }
